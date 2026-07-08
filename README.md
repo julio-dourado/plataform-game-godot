@@ -6,15 +6,16 @@ Bem-vindo ao repositório do meu primeiro jogo de plataforma 2D feito na **Godot
 
 ## 🚀 Como Jogar
 
-Você pode baixar as versões compiladas do jogo para o seu sistema operacional nos links abaixo:
+Baixe a versão mais recente na página de [Releases](https://github.com/julio-dourado/plataform-game-godot/releases).
 
-- 🍎 **Mac**: Baixar versão para Mac
-- 🪟 **Windows**: Baixar versão para Windows
-- 🐧 **Linux**: Baixar versão para Linux
-- 📱 **Android**: Baixar APK
-- 🌐 **Navegador (HTML5)**: Jogar online no Itch.io
+### Versão 1.0.0
 
-*(Os arquivos de build não ficam neste repositório. Eles são publicados separadamente, por exemplo no Itch.io ou nas Releases do GitHub.)*
+- 🪟 **Windows**: [FirstGame-v1.0.0-windows.zip](https://github.com/julio-dourado/plataform-game-godot/releases/download/v1.0.0/FirstGame-v1.0.0-windows.zip)
+- 🐧 **Linux**: [FirstGame-v1.0.0-linux.zip](https://github.com/julio-dourado/plataform-game-godot/releases/download/v1.0.0/FirstGame-v1.0.0-linux.zip)
+- 🍎 **Mac**: [FirstGame-v1.0.0-mac.dmg](https://github.com/julio-dourado/plataform-game-godot/releases/download/v1.0.0/FirstGame-v1.0.0-mac.dmg)
+- 📱 **Android**: [FirstGame-v1.0.0-android.apk](https://github.com/julio-dourado/plataform-game-godot/releases/download/v1.0.0/FirstGame-v1.0.0-android.apk)
+
+> ⚠️ A versão Android foi assinada com uma chave de debug. Para publicar na Google Play Store será necessário gerar um keystore próprio e reexportar o APK/AAB assinado.
 
 ## 🛠️ Para Desenvolvedores
 
