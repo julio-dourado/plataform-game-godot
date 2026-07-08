@@ -1,0 +1,41 @@
+# ==========================================
+# ARQUIVO .gitignore PARA GODOT 4
+# ==========================================
+# Este arquivo diz ao Git o que ele NÃO deve salvar.
+# Coloque este arquivo na pasta raiz do seu projeto.
+
+# 1. Ignorar a pasta de cache do Godot 4 (MUITO IMPORTANTE)
+# O Godot recria essa pasta automaticamente em qualquer PC novo.
+.godot/
+
+# 2. Ignorar arquivos de exportação e compilados
+# Nunca suba executáveis para o código-fonte!
+export/
+builds/
+Exportações/
+dist/
+*.exe
+*.apk
+*.aab
+*.app
+*.dmg
+*.zip
+*.tar.gz
+*.pck
+*.x86_64
+*.x86_32
+
+# 3. Ignorar arquivos de sistema operacional (Mac/Windows)
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/
+
+# 4. Ignorar arquivos temporários e de backup de editores
+*.tmp
+*.swp
+*.swo
+*~
+.vscode/settings.json
